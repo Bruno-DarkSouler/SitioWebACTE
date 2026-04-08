@@ -1,0 +1,33 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#foto_perfil{
+    object-fit: cover;
+    object-position: 50% 50%;
+    height: 100%;
+    width: 100%;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.campo_perfil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10rem;
+}
+
+#contenedor_perfil{
+    background-color: var(--claro);
+    width: 70vw;
+    border: 1px solid var(--azul);
+}
+
+#contenedor_perfil.dark{
+    background-color: var(--oscuro);
+}
